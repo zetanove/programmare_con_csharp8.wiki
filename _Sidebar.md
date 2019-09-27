@@ -1,0 +1,1 @@
+![](https://antoniopelleriti.it/wp-content/uploads/2019/09/cover-progcsharp8.jpg)
