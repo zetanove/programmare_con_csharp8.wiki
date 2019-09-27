@@ -1,3 +1,1 @@
-https://www.antoniopelleriti.it
-
-https://amzn.to/2naCd5M
+ulteriori info su: https://www.antoniopelleriti.it
