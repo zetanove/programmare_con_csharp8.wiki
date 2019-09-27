@@ -1,1 +1,0 @@
-Esempi e esercizi svolti del libro Programmare con C# 8, guida completa.
