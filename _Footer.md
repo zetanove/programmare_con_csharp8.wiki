@@ -1,1 +1,1 @@
-ulteriori info su: https://www.antoniopelleriti.it
+ulteriori info su: https://antoniopelleriti.it/libro-programmare-con-csharp-8/
